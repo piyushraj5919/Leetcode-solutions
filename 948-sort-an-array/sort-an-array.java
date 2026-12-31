@@ -1,5 +1,10 @@
 class Solution {
     public int[] sortArray(int[] nums) {
+
+
+        // Arrays.sort(nums);
+        // return nums;
+        
         
         int n = nums.length;
         built_max(nums, n);
@@ -42,5 +47,7 @@ class Solution {
 
         }
 
+
     }
+    
 }
